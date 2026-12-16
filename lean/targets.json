@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-212534-671E-ConvergenceOfErdosAlternatingPrimeSeries",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "969e1df96855b6c238823c7f5421ed55d10303169b3a52e377b75effef734225",
+      "source": {
+        "revision": "f2242ac7aa4071267f3493613d757bda28e4b3fe",
+        "path": "README.md",
+        "sha256": "21522f6ed2c0e5ed1bb577cf5d90202bdf63ffa2480e2d920bac268bc6de8282",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Terence Tao, arXiv 2308.07205v3 (23 August 2023), page 1, Question 1.1 and the attribution immediately before it. Erdős Problems, numbered statement 15.",
+        "prior_credit": "Paul Erdős posed the question. Mustafa Said observed the equivalent prime-counting formulation, which Tao proves in Section 2. Tao’s Theorem 1.4 proves convergence under his quantitative Hardy–Littlewood prime tuples Conjecture 1.3."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $N$, form the real partial sum\n$$\nS_N=\\sum_{n=1}^{N}(-1)^n\\frac{n}{p_n}.\n$$\nDoes the sequence $(S_N)_{N\\ge 1}$ converge to a finite real limit as $N\\to\\infty$?",
+          "title": "Erdős Problem 15 on convergence of an alternating series over the primes",
+          "value": "A proof establishes a finite limit for the real partial sums taken in increasing prime-index order. A disproof rules out every real limit for that same sequence."
+        },
+        "zh": {
+          "statement": "对每个正整数 $N$，取实数部分和\n$$\nS_N=\\sum_{n=1}^{N}(-1)^n\\frac{n}{p_n}.\n$$\n当 $N\\to\\infty$ 时，数列 $(S_N)_{N\\ge 1}$ 是否收敛到某个实数？",
+          "title": "埃尔德什第 15 题：素数交错级数的收敛性",
+          "value": "证明可确认按素数下标递增取和的实数部分和存在极限。否证可确认同一数列不存在实数极限。"
+        }
+      }
+    }
+  }
 }
